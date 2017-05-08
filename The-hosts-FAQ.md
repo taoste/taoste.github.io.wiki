@@ -1,6 +1,6 @@
 欢迎阅读 **The hosts FAQ** 。请使用浏览器的搜索功能（一般是 <kbd>Ctrl</kbd> + <kbd>F</kbd> ）搜索您正在寻找的问题解决方案。
 
-如果 FAQ 没有涉及到的问题，请在 [Issues](https://github.com/racaljk/hosts/issues) 页面搜索是否有相关问题，如果都尝试过也没有找到解决方案，请开启一个 [New issue](https://github.com/racaljk/hosts/issues/new) 反馈问题。
+如果 FAQ 没有涉及到的问题，请在 [Issues](https://github.com/taoste/taoste.github.io/issues) 页面搜索是否有相关问题，如果都尝试过也没有找到解决方案，请开启一个 [New issue](https://github.com/taoste/taoste.github.io/issues/new) 反馈问题。
 
 ------------------
 
