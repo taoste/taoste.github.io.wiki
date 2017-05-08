@@ -29,4 +29,4 @@
 
 ### 为什么在移动设备上使用 hosts 时出错？
 
-详见链接：[为什么不推荐在移动设备上使用hosts？](https://github.com/racaljk/hosts/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E6%8E%A8%E8%8D%90%E5%9C%A8%E7%A7%BB%E5%8A%A8%E8%AE%BE%E5%A4%87%E4%B8%8A%E4%BD%BF%E7%94%A8hosts%EF%BC%9F)
+详见链接：[为什么不推荐在移动设备上使用hosts？](https://github.com/taoste/taoste.github.io/wiki/The-hosts-FAQ/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E6%8E%A8%E8%8D%90%E5%9C%A8%E7%A7%BB%E5%8A%A8%E8%AE%BE%E5%A4%87%E4%B8%8A%E4%BD%BF%E7%94%A8hosts%EF%BC%9F)
