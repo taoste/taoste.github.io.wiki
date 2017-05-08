@@ -40,7 +40,7 @@
 
 -------
 
-文章来自我的博客 https://blog.aofall.com/archives/3.html
+文章来自博客 https://blog.aofall.com/archives/3.html
 
 （完）
 
