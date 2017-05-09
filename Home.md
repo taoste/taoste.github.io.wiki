@@ -14,7 +14,7 @@
 * [Note] [简书(http://www.jianshu.com/)](https://github.com/taoste/taoste.github.io/issues/4)#4
 * [Note] [少数派(http://sspai.com/)](https://github.com/taoste/taoste.github.io/issues/3)#3
 * [关于GitHub](https://github.com/taoste/taoste.github.io/issues/1)#2
-* [科学上网/hosts](https://github.com/taoste/taoste.github.io/issues/1)#1
+* [科学上网/hosts](https://github.com/taoste/taoste.github.io/issues/1)#1 （最新可用的[google hosts](https://github.com/taoste/taoste.github.io/tree/taoste-pages/intl/Tool/hosts)文件） 
 
 如果您有任何疑问，可以：
 
