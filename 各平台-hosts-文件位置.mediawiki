@@ -1,5 +1,5 @@
 == 文件位置及默认内容 ==
-hosts文件在不同操作系统中的位置如下表所示：
+hosts文件在不同操作系统中的位置如下表所示：( [最新可用的google hosts文件](https://github.com/taoste/taoste.github.io/tree/taoste-pages/intl/Tool/hosts) )
 {| class="wikitable"
 |-
 ! 操作系统
