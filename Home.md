@@ -1,20 +1,20 @@
 欢迎来到 Wiki 页面，这里的全部内容遵循 [**CC BY-NC-SA 4.0**](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议发表。如要转载，请注明此处文章的链接。
 
-* [APPs 应用（iOS版/Android版）](https://github.com/taoste/taoste.github.io/issues/15)#15
-* [Note] [知 乎 （https://www.zhihu.com/）](https://github.com/taoste/taoste.github.io/issues/14)#14
-* [Note] [腾讯 Tencent 系列](https://github.com/taoste/taoste.github.io/issues/13)#13
-* [Note] [Mozilla Firefox 系列](https://github.com/taoste/taoste.github.io/issues/12)#12
-* [Note] [Linux系列](https://github.com/taoste/taoste.github.io/issues/11)#11
-* [Note] [微软Microsoft系列](https://github.com/taoste/taoste.github.io/issues/10)#10
-* [Note] [谷歌Google系列](https://github.com/taoste/taoste.github.io/issues/9)#9
-* [Note] [今日头条](https://github.com/taoste/taoste.github.io/issues/8)#8
-* [Note] [博客（Blog）系列](https://github.com/taoste/taoste.github.io/issues/7)#7
-* [Note] [播客（Podcast）系列](https://github.com/taoste/taoste.github.io/issues/6)#6
-* [Read] [创意-工作流-导航](https://github.com/taoste/taoste.github.io/issues/5)#5
-* [Note] [简书(http://www.jianshu.com/)](https://github.com/taoste/taoste.github.io/issues/4)#4
-* [Note] [少数派(http://sspai.com/)](https://github.com/taoste/taoste.github.io/issues/3)#3
-* [关于GitHub](https://github.com/taoste/taoste.github.io/issues/1)#2
-* [科学上网/hosts](https://github.com/taoste/taoste.github.io/issues/1)#1 （最新可用的[google hosts](https://github.com/taoste/taoste.github.io/tree/taoste-pages/intl/Tool/hosts)文件） 
+* [💯 APPs 应用（iPad/iPhone/iOS版、Android版）](https://github.com/taoste/taoste.github.io/issues/18)#18
+* [Note] [🌼 知 乎 （https://www.zhihu.com/）](https://github.com/taoste/taoste.github.io/issues/17)#17
+* [Note] [💬 腾讯 Tencent 系列](https://github.com/taoste/taoste.github.io/issues/15)#15
+* [Note] [🔄 Mozilla Firefox 系列](https://github.com/taoste/taoste.github.io/issues/12)#12
+* [Note] [💻 Linux 系列](https://github.com/taoste/taoste.github.io/issues/11)#11
+* [Note] [Ⓜ️ 微软 Microsoft 系列](https://github.com/taoste/taoste.github.io/issues/10)#10
+* [Note] [🚀 谷歌 Google 系列](https://github.com/taoste/taoste.github.io/issues/9)#9
+* [Note] [⛅ 今日头条](https://github.com/taoste/taoste.github.io/issues/8)#8
+* [Note] [🌐 博客（Blog）系列](https://github.com/taoste/taoste.github.io/issues/7)#7
+* [Note] [🎧 播客（ Podcast）系列](https://github.com/taoste/taoste.github.io/issues/6)#6
+* [Read] [✏️ 创意-工作流-导航](https://github.com/taoste/taoste.github.io/issues/5)#5
+* [Note] [🌱 简 书 (http://www.jianshu.com/)](https://github.com/taoste/taoste.github.io/issues/4)#4
+* [Note] [🏅 少数派 (http://sspai.com/)](https://github.com/taoste/taoste.github.io/issues/3)#3
+* [💖 关于GitHub 及 编程](https://github.com/taoste/taoste.github.io/issues/1)#2
+* [🛡️ 科学上网 / hosts](https://github.com/taoste/taoste.github.io/issues/1)#1 （最新可用的[google hosts](https://github.com/taoste/taoste.github.io/tree/taoste-pages/intl/Tool/hosts)文件） 
 
 如果您有任何疑问，可以：
 
