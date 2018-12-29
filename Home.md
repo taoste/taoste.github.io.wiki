@@ -4,10 +4,10 @@
 * [💯 APPs 应用（iPad/iPhone/iOS版、Android版）](https://github.com/taoste/taoste.github.io/issues/18)#18
 * [Note] [🌼 知 乎 （https://www.zhihu.com/）](https://github.com/taoste/taoste.github.io/issues/17)#17
 * [Note] [💬 腾讯 Tencent 系列](https://github.com/taoste/taoste.github.io/issues/15)#15
-* [Note] [🔄 Mozilla Firefox 系列](https://github.com/taoste/taoste.github.io/issues/12)#12
+* [[Note](https://github.com/taoste/Hello-World/tree/master/Tools/Mozilla%20Firefox）] [🔄 Mozilla Firefox 系列](https://github.com/taoste/taoste.github.io/issues/12)#12
 * [Note] [💻 Linux 系列](https://github.com/taoste/taoste.github.io/issues/11)#11
-* [Note] [Ⓜ️ 微软 Microsoft 系列](https://github.com/taoste/taoste.github.io/issues/10)#10
-* [Note] [🚀 谷歌 Google 系列](https://github.com/taoste/taoste.github.io/issues/9)#9
+* [[Note](https://github.com/taoste/Hello-World/tree/master/Tools/Microsoft%20Windows%2010)] [Ⓜ️ 微软 Microsoft 系列](https://github.com/taoste/taoste.github.io/issues/10)#10
+* [[Note](https://github.com/taoste/Hello-World/tree/master/Tools/Google%20Chromehttps://github.com/taoste/Hello-World/tree/master/Tools/Google%20Chrome)] [🚀 谷歌 Google 系列](https://github.com/taoste/taoste.github.io/issues/9)#9
 * [Note] [⛅ 今日头条](https://github.com/taoste/taoste.github.io/issues/8)#8
 * [Note] [🌐 博客（Blog）系列](https://github.com/taoste/taoste.github.io/issues/7)#7
 * [Note] [🎧 播客（ Podcast）系列](https://github.com/taoste/taoste.github.io/issues/6)#6
