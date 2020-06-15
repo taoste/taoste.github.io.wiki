@@ -1,6 +1,6 @@
 欢迎来到 Wiki 页面，这里的全部内容遵循 [**CC BY-NC-SA 4.0**](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议发表。如要转载，请注明此处文章的链接。
 
-* [Note] [💯 🍬儿 童 网 站 （Kids）](https://github.com/taoste/taoste.github.io/issues/21)#21
+* [Note] [🍬儿 童 网 站 （Kids）](https://github.com/taoste/taoste.github.io/issues/21)#21
 * [Note] [💯 APPs 应用（iPad/iPhone/iOS版、Android版）](https://github.com/taoste/taoste.github.io/issues/18)#18
 * [Note] [🌼 知 乎 （https://www.zhihu.com/）](https://github.com/taoste/taoste.github.io/issues/17)#17
 * [Note] [💬 腾讯 Tencent 系列](https://github.com/taoste/taoste.github.io/issues/15)#15
@@ -14,8 +14,8 @@
 * [Read] [✏️ 创意-工作流-导航](https://github.com/taoste/taoste.github.io/issues/5)#5
 * [Note] [🌱 简 书 (http://www.jianshu.com/)](https://github.com/taoste/taoste.github.io/issues/4)#4
 * [Note] [🏅 少数派 (http://sspai.com/)](https://github.com/taoste/taoste.github.io/issues/3)#3
-* [💖 关于GitHub 及 编程](https://github.com/taoste/taoste.github.io/issues/1)#2
-* [🛡️ 科学上网 / hosts](https://github.com/taoste/taoste.github.io/issues/1)#1 （最新可用的[google hosts](https://github.com/taoste/taoste.github.io/tree/taoste-pages/intl/Tool/hosts)文件） 
+* [Note] [💖 关于GitHub 及 编程](https://github.com/taoste/taoste.github.io/issues/1)#2
+* [Note] [🛡️ 科学上网 / hosts](https://github.com/taoste/taoste.github.io/issues/1)#1 （最新可用的[google hosts](https://github.com/taoste/taoste.github.io/tree/taoste-pages/intl/Tool/hosts)文件） 
 
 如果您有任何疑问，可以：
 
