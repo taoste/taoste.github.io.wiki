@@ -14,7 +14,7 @@
 * [Read] [✏️ 创意-工作流-导航](https://github.com/taoste/taoste.github.io/issues/5)#5
 * [Note] [🌱 简 书 (http://www.jianshu.com/)](https://github.com/taoste/taoste.github.io/issues/4)#4
 * [Note] [🏅 少数派 (http://sspai.com/)](https://github.com/taoste/taoste.github.io/issues/3)#3
-* [Note] [💖 关于GitHub 及 编程](https://github.com/taoste/taoste.github.io/issues/1)#2
+* [Note] [💖 关于GitHub 及 编程](https://github.com/taoste/taoste.github.io/issues/2)#2
 * [Note] [🛡️ 科学上网 / hosts](https://github.com/taoste/taoste.github.io/issues/1)#1 （最新可用的[google hosts](https://github.com/taoste/taoste.github.io/tree/taoste-pages/intl/Tool/hosts)文件） 
 
 如果您有任何疑问，可以：
