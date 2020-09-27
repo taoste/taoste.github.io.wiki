@@ -23,6 +23,8 @@
 3. 搜索现有的 [**issues**](https://github.com/taoste/taoste.github.io/issues)；
 2. 使用 [**Google**](https://www.google.com/ncr) 搜索解决方案。
 
+ 🔄 [**🔗Wiki**](https://github.com/taoste/taoste.github.io/wiki) / [**📕eBook**](https://github.com/taoste/Hello-World/tree/master/eBook/) -- 升维思考（抬头看天），降维行动（低头走路）
+
 如果通过以上途径依旧无法解决问题，请创建一个 [New issue](/taoste/taoste.github.io/issues/new) 。
 
 ---------------------------
